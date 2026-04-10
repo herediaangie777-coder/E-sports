@@ -1,0 +1,8 @@
+Django>=4.2
+djangorestframework>=3.14
+python-dotenv
+mssql-django
+pyodbc
+coreapi
+django-cors-headers
+django-filter
